@@ -64,7 +64,7 @@ make run-net           # legacy + e1000 + red de usuario de QEMU
 
 ### Grabar en USB y arrancar en hardware real
 
-> Grabar la imagen **borra el pendrive entero**. Usa uno dedicado.
+> ⚠️ Grabar la imagen **borra el pendrive entero**. Usa uno dedicado.
 
 - **Windows:** Rufus, selecciona `iaos.img` y graba en **modo DD**
   (no ISO).
@@ -171,7 +171,7 @@ make run-net           # legacy + e1000 + QEMU user networking
 
 ### Flash to USB and boot on real hardware
 
-> Flashing **erases the whole stick**. Use a dedicated one.
+> ⚠️ Flashing **erases the whole stick**. Use a dedicated one.
 
 - **Windows:** Rufus, select `iaos.img`, write in **DD mode** (not ISO).
 - **Linux/macOS:** `sudo dd if=iaos.img of=/dev/sdX bs=4M status=progress`
