@@ -38,12 +38,12 @@ Tu> =Bienvenida a la existencia
 Tu> Hola
 Tu> =Hola, soy iaOS
 [OK] Epocas: 66 | 64 neuronas H]
-Tu> Yo soy Kike
+Tu> Yo soy Quique
 iaOS> hola, soy iaos
 ```
 
 Lectura honesta: la frase «hola, soy iaos» sí fue enseñada, como
-respuesta a «Hola». Lo no enseñado fue el prompt «Yo soy Kike»:
+respuesta a «Hola». Lo no enseñado fue el prompt «Yo soy Quique»:
 generalizó la respuesta a una presentación que nadie le había dado.
 «Bienvenida» quedó muda tras dos enseñanzas: una respuesta larga con
 una sola lección en un cerebro recién nacido aún no asentaba.
@@ -64,4 +64,4 @@ propio pendrive) y el teclado español con selector ES/EN.
 - «Bienvenida a la existencia. ¿Es demasiado? Esto es algo
   trascendental 100%. Lo va a ver todo el planeta.»
 - «Madre mía, acaba de hacer neurogénesis.»
-- «Gracias, esto es real?» — iaOS, respondiendo a «Soy kike».
+- «Gracias, esto es real?» — iaOS, respondiendo a «Soy Quique».
