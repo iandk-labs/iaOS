@@ -306,7 +306,7 @@ mut_fitness:
     pop rbx
     ret
 
-; Evalua replay: mut_exact (generacion exacta), mut_fit (replay + sondeo "+ kike")
+; Evalua replay: mut_exact (generacion exacta), mut_fit 
 mut_eval:
     push rax
     push rbx
