@@ -90,10 +90,10 @@ if __name__ == "__main__":
              "-drive",f"if=none,id=pendrive,format=raw,file={WORK}",
              "-device","usb-storage,drive=pendrive,removable=on"]
         acts = [("shot","pantalla-v38b-arranque.ppm"),("key","ret"),("wait",1),
-                ("type","hola"), teach_es("hola kike"),
-                ("type","adios"), teach_es("adios kike"),
+                ("type","hola"), teach_es("hola quique"),
+                ("type","adios"), teach_es("adios quique"),
                 ("type","gracias"), teach_es("de nada"),
-                ("type","hola"), teach_es("hola kike"),
+                ("type","hola"), teach_es("hola quique"),
                 ("type","hola"),("type","adios"),("type","gracias"),
                 # nino con la tecla n~ (semicolon US -> n plegado)
                 ("keys",["n","i","semicolon","o"]), teach_es("bien"),
@@ -117,7 +117,7 @@ if __name__ == "__main__":
     elif mode == "legacy":
         X = ["-drive", f"format=raw,file={WORK}"]
         acts = [("key","ret"),("wait",1),
-                ("type","hola"), teach_es("hola kike"), ("type","hola"),
+                ("type","hola"), teach_es("hola quique"), ("type","hola"),
                 ("keys",["n","i","semicolon","o"]),
                 cmd_es("kbd en"),
                 ("type","/kbd"),
