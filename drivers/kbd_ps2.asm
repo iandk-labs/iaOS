@@ -1,7 +1,7 @@
 [BITS 64]
 
 ; v3.8: selector de teclado ES/EN (HID xHCI + PS/2 comparten layout).
-; kbd_layout: 0 = ES (defecto, teclado de Kike), 1 = EN.
+; kbd_layout: 0 = ES (defecto, teclado de ES), 1 = EN.
 ; Persistencia: byte en Arena+0xAB0 (hueco libre tras estado mutacion
 ; 0x0980+304=0xAB0, antes de K_mem 0xAC0): 's'=ES, 'e'=EN, 0=ES (cerebros
 ; anteriores a v3.8, sin romper formato ni magic).
