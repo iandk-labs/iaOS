@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - name: "iandk labs"
+title: "iandk-labs/iaOS: AI-Bare.Metal "
+version: "iaOS-V8.0-rc3"
+doi: "10.5281/zenodo.25613212"
+date-released: 2026-12-24
+url: "https://github.com/iandk-labs/iaOS"
